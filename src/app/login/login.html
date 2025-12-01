@@ -1,0 +1,44 @@
+<h1>Es praktizejos.</h1>
+<p>mans mērķis ir saprast konstrukciju kā es izveidoju jaunu komponentu un kas man ir nepieciešams, lai to ieliktu mājaslapā.</p>
+
+<ol>
+<li>Izveido jaunu mapi ar komponentu</li>
+<li>mapē ieliec .css .html un .ts failu, lai var ielikt kontetu un to parādīt mājaslapā</li>
+<li>ieraksti kaut ko iekš .html faila, lai var pārbaudīt, ka kaut kas rādas lapā - tagad to daru</li>
+<li>šis ir opcionāli - ieliec kko .css failā, lai būtu acīm patīkami</li>
+<li>Tad vajag main-app.ts failā uzrakstīt funkcijas, lai angular parādītu šo komponentu lapā
+    <ul>
+        <li>Importejam login komponentu ar - import Login from './login/login';</li>
+        <li>norādam ko mēs importējam pie importiem - imports:  Login, </li>
+    </ul>
+<li>atver main-app.html šī ir tā galvanā mājaslapa, kurā visus komponentus liksi kopā</li>
+<li>tagad iekš main-app.html ieliec šo komponentu ar app-selektora nosaukumu</li>
+</ol>
+
+<div>
+    <form class="login">
+        <label for="username">Lietotājvārds:</label>
+        <input type="text" id="username" name="username"><br><br>
+        <label for="password">Parole:</label>
+        <input type="password" id="password" name="password"><br><br>
+        <button type="submit">Ienākt</button>
+    </form>
+</div>
+
+<div>
+    <form class="register">
+        <label for="new-username">Jauns lietotājvārds:</label>
+        <input type="text" id="new-username" name="new-username"><br><br>
+        <label for="new-password">Jauna parole:</label>
+        <input type="password" id="new-password" name="new-password"><br><br>
+        <label for="email">E-pasts:</label>
+        <input type="email" id="email" name="email"><br><br>
+        <label for="vards">Vārds:</label>
+        <input type="text" id="vards" name="vards"><br><br>
+        <label for="uzvards">Uzvārds:</label>
+        <input type="text" id="uzvards" name="uzvards"><br><br>
+        <label for="telefons">Telefona numurs:</label>
+        <input type="tel" id="telefons" name="telefons"><br><br>
+        <button type="submit">Reģistrēties</button>
+    </form>
+</div>
